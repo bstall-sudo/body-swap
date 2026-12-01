@@ -17615,7 +17615,7 @@ MonoBehaviour:
     sourcePath: 
     isExternal: 0
   - avatarId: MineCraft4Beiner_001
-    prefab: {fileID: 397569336051734670, guid: 2b22446124a65ef4ebfd070a8ae85028, type: 3}
+    prefab: {fileID: 4374746197494206916, guid: 40530ffbaae95b147be8e22887b378f7, type: 3}
     previewSprite: {fileID: 21300000, guid: 06a5f20f543d82d4c909586b1e899b13, type: 3}
     sourcePath: 
     isExternal: 0
@@ -61592,7 +61592,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1191703870}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.26142266
+  m_Size: 0.25488308
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
