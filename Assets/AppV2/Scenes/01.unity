@@ -17649,6 +17649,16 @@ MonoBehaviour:
     previewSprite: {fileID: 21300000, guid: d3467d68232dc634084137108b5aa98b, type: 3}
     sourcePath: 
     isExternal: 0
+  - avatarId: BlauesHalskrausenMonster_001
+    prefab: {fileID: 6187348179432484600, guid: 28ee1d310a367c7438b102a5320abf96, type: 3}
+    previewSprite: {fileID: 21300000, guid: b13081ce8efc22f44a276d91e05356de, type: 3}
+    sourcePath: 
+    isExternal: 0
+  - avatarId: RoterRastaMann_001
+    prefab: {fileID: 895514047987419274, guid: 546e609a5aea57e408c9bd81ba96bea5, type: 3}
+    previewSprite: {fileID: 21300000, guid: 823247e5d55a2174bb65b54e2bb09d5f, type: 3}
+    sourcePath: 
+    isExternal: 0
 --- !u!1 &236542514
 GameObject:
   m_ObjectHideFlags: 0
@@ -61592,7 +61602,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1191703870}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.25488308
+  m_Size: 0.25507247
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
