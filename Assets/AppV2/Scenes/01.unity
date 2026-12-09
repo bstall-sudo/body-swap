@@ -17659,6 +17659,26 @@ MonoBehaviour:
     previewSprite: {fileID: 21300000, guid: 823247e5d55a2174bb65b54e2bb09d5f, type: 3}
     sourcePath: 
     isExternal: 0
+  - avatarId: DreiKopf_001
+    prefab: {fileID: 5118216272344359267, guid: b054c462d89a1f2419b3e450cbbace26, type: 3}
+    previewSprite: {fileID: 21300000, guid: 555d845fd26e3944b925802193f76f79, type: 3}
+    sourcePath: 
+    isExternal: 0
+  - avatarId: HammerFrau_001
+    prefab: {fileID: 6104390145418012890, guid: 151ad5f4965db0348bce566c25d7c687, type: 3}
+    previewSprite: {fileID: 21300000, guid: f49906dd87774cf45848830f95cbfbb1, type: 3}
+    sourcePath: 
+    isExternal: 0
+  - avatarId: JoJo_001
+    prefab: {fileID: 919132149155446097, guid: b6e92aca78666c14facccb1a6def7a00, type: 3}
+    previewSprite: {fileID: 21300000, guid: ebc14cdb1f84e694ba7b5545d64249d7, type: 3}
+    sourcePath: 
+    isExternal: 0
+  - avatarId: Leo_001
+    prefab: {fileID: 3907679202407518854, guid: f15f03b4da81a30428552a1c5bb04080, type: 3}
+    previewSprite: {fileID: 21300000, guid: 69413554693f9a749b82fa9ce7cae1dc, type: 3}
+    sourcePath: 
+    isExternal: 0
 --- !u!1 &236542514
 GameObject:
   m_ObjectHideFlags: 0
@@ -61602,7 +61622,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1191703870}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.25507247
+  m_Size: 0.25498274
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
